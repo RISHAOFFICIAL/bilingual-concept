@@ -26,7 +26,10 @@ section{padding:64px 0}h2{font-family:Georgia,serif;font-size:40px;color:var(--n
 .quote{background:var(--navy);color:#fff;border-radius:16px;padding:38px}.quote blockquote{font-family:Georgia,serif;font-size:32px;font-style:italic;line-height:1.3;margin:12px 0}
 footer{background:var(--cream);padding:34px 0;color:var(--mut);font-size:15px}
 @media(max-width:900px){.cards,.strip .wrap{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}h1{font-size:44px}}
-@media(max-width:560px){.cards,.strip .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){.cards{grid-template-columns:1fr 1fr;gap:12px}.strip .wrap{grid-template-columns:1fr 1fr;gap:12px}
+.hero{min-height:440px}.hero .wrap{padding:44px 20px}h1{font-size:38px}.lede{font-size:17px}
+section{padding:36px 0}h2{font-size:30px}.card img{height:96px}.card div{padding:12px}.card h3{font-size:17px}.card p{font-size:14px}
+.split img{height:240px}.quote{padding:24px}.quote blockquote{font-size:24px}.stats b{font-size:32px}}
 
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
