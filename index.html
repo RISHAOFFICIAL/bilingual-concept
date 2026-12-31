@@ -12,7 +12,7 @@ header{padding:28px 0 18px;border-bottom:3px solid var(--navy)} .brand{font-size
 h1{font-size:64px;line-height:1.02;color:var(--navy);margin:14px 0} .lede{font:20px/1.55 Arial;max-width:560px}
 .btn{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;font:700 16px Arial;padding:15px 22px;margin-top:24px}
 .alt{font:700 16px Arial;color:var(--red);margin-left:18px}
-.photo{background:linear-gradient(160deg,#c6d3dc,#7e8f9e);min-height:420px;display:flex;align-items:end;padding:22px;color:#fff;font:15px Arial}
+.photo{min-height:460px;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo figcaption{position:absolute;left:0;right:0;bottom:0;background:rgba(16,36,62,.88);color:#fff;padding:14px 18px;font:14px Arial}
 .paths{border-top:3px solid var(--navy);padding:34px 0} h2{font-size:38px;color:var(--navy)}
 .row{display:grid;grid-template-columns:60px 1fr 1fr 220px;gap:20px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
 .num{font:700 18px Arial;color:var(--red)} .row h3{margin:0;font-size:26px;color:var(--navy)} .row p{font:16px/1.5 Arial;margin:0} .es{font-style:italic;color:var(--mut)}
@@ -29,7 +29,7 @@ footer{border-top:3px solid var(--navy);padding:24px 0 40px;font:15px Arial;colo
 <h1>Business advice, in the language you think in.</h1>
 <p class="lede">Workshops, one-to-one guidance, membership, scholarships, and government-contracting support, in English and Spanish, from people who know this region.</p>
 <a class="btn" href="#membership">Become a member</a><a class="alt" href="#programs">Ver programas</a></div>
-<div class="photo">Photography direction: a member owner at work in her own shop. Natural light. Caption names the business.</div></section>
+<figure class="photo"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1200&q=80" alt="Business owner working with a client"><figcaption>Member owner at work. Concept photography, final site uses named member photos with permission.</figcaption></figure></section>
 <section class="paths" id="programs"><h2>Where do you want to start?</h2>
 <div class="row"><span class="num">01</span><h3>Start or grow a business</h3><p>Advising, workshops, and referrals for owners at every stage.</p><span class="es">Programas y asesoría</span></div>
 <div class="row" id="membership"><span class="num">02</span><h3>Membership</h3><p>Visibility, connections, and a voice in the region's business community.</p><span class="es">Membresía</span></div>
@@ -42,6 +42,8 @@ footer{border-top:3px solid var(--navy);padding:24px 0 40px;font:15px Arial;colo
 <p class="tag">Dates, locations, and registration updated by staff.</p></div>
 <div class="story"><div class="kicker">MEMBER STORY</div><blockquote>“The workshop was the first time the paperwork made sense in Spanish.”</blockquote>
 <p class="tag">Placeholder for a named member, with permission, in both languages.</p></div></section>
+<section class="split"><div class="story"><div class="kicker">WORKSHOPS</div><h2>Learn it in English. Use it in Spanish.</h2><p class="lede">Bilingual sessions, staff-updated registration, and materials members can actually use.</p></div>
+<figure class="photo" style="min-height:320px"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=80" alt="Small business workshop session"><figcaption>Workshop concept image.</figcaption></figure></section>
 </main>
 <footer><div class="wrap">Built for phones first. Staff update events, stories, and scholarships without a developer. Spanish reviewed and approved before publication.<br><br>Concept demonstration by Lexis Sapphire Studio, not a commissioned client project. Not final brand.</div></footer>
 </body></html>
